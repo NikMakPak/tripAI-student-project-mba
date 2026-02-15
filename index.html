@@ -1,0 +1,1129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TripAI: AI for Travel Agencies</title>
+    <meta
+      name="description"
+      content="TripAI delivers custom itineraries with real pricing in seconds—24/7—so your agency can handle 3x more inquiries without hiring a single person."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="site-header" id="top">
+      <div class="header-main">
+        <div class="container header-main-inner">
+          <a href="/" class="logo" aria-label="TripAI Home">
+            <svg
+              class="logo-icon"
+              viewBox="0 0 40 40"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect width="40" height="40" rx="10" fill="white" />
+              <path d="M12 14h16v3H22v12h-4V17h-6v-3z" fill="#1a6aff" />
+              <circle cx="30" cy="14" r="3" fill="#00d4aa" />
+            </svg>
+            <span class="logo-text"
+              >Trip<span class="logo-accent">AI</span></span
+            >
+          </a>
+          <nav class="main-nav" id="main-nav">
+            <ul class="nav-links">
+              <li><a href="#features">Features</a></li>
+              <li><a href="#how-it-works">How It Works</a></li>
+              <li><a href="#integrations">Integrations</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+          <a href="https://tripai.com/login" class="header-login">Login</a>
+          <a href="#trial" class="btn btn-white">Start Free Trial</a>
+          <button
+            class="mobile-menu-toggle"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-menu" id="mobile-menu">
+      <nav>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#integrations">Integrations</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li>
+            <a href="#trial" class="btn btn-primary" style="margin-top: 1rem"
+              >Start Free Trial</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <main id="main-content">
+      <!-- ===== HERO SECTION ===== -->
+      <section class="hero">
+        <div class="hero-bg-shapes">
+          <div class="hero-shape hero-shape-1"></div>
+          <div class="hero-shape hero-shape-2"></div>
+          <div class="hero-shape hero-shape-3"></div>
+        </div>
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <span class="hero-badge">YOUR 24/7 TRAVEL AGENT</span>
+            <h1>
+              Meet TripAI: An AI agent that handles client quotes while you
+              <span class="gradient-text">focus on closing deals</span>
+            </h1>
+            <p class="hero-description">
+              Your clients want instant answers. Your team is drowning in quote
+              requests. TripAI delivers custom itineraries with real pricing in
+              seconds—24/7—so your agency can handle 3x more inquiries without
+              hiring a single person.
+            </p>
+            <div class="hero-cta">
+              <a href="#trial" class="btn btn-accent btn-lg"
+                >Start Free 30-Day Trial</a
+              >
+              <a href="#how-it-works" class="btn btn-outline-white btn-lg"
+                >See How It Works</a
+              >
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <span class="hero-stat-number">3×</span>
+                <span class="hero-stat-label">More inquiries handled</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-number">23%</span>
+                <span class="hero-stat-label">Lead conversion increase</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-number">30s</span>
+                <span class="hero-stat-label">Average response time</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-mockup">
+              <div class="mockup-browser">
+                <div class="mockup-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-chat">
+                    <div class="mockup-msg mockup-msg-user">
+                      <div class="mockup-avatar mockup-avatar-user">C</div>
+                      <div class="mockup-bubble">
+                        I need a 7-day Bali package for 2 adults, departing
+                        March 15. Budget around $4,000 total.
+                      </div>
+                    </div>
+                    <div class="mockup-msg mockup-msg-ai">
+                      <div class="mockup-avatar mockup-avatar-ai">
+                        <svg viewBox="0 0 24 24" fill="none">
+                          <rect width="24" height="24" rx="6" fill="#1a6aff" />
+                          <path d="M7 9h10v2H7zm0 4h7v2H7z" fill="white" />
+                        </svg>
+                      </div>
+                      <div class="mockup-bubble">
+                        <strong>✨ Bali Paradise Package — 7 Nights</strong
+                        ><br />
+                        ✈️ Round-trip flights: $1,240/pp<br />
+                        🏨 Ubud Villas Resort: $156/night<br />
+                        🎯 3 activities included<br />
+                        <span class="mockup-price">Total: $3,872</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mockup-tag">Powered by your supplier rates</div>
+                </div>
+              </div>
+              <div class="hero-floating-card hero-floating-card-1">
+                <div class="floating-icon">⚡</div>
+                <div>
+                  <strong>Quote Generated</strong>
+                  <span>in 28 seconds</span>
+                </div>
+              </div>
+              <div class="hero-floating-card hero-floating-card-2">
+                <div class="floating-icon">🎯</div>
+                <div>
+                  <strong>Margin Check</strong>
+                  <span>18% — Approved ✓</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FEATURES SECTION ===== -->
+      <section class="section features-section" id="features">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Why TripAI</span>
+            <h2>One AI agent to grow your travel agency</h2>
+            <p class="section-subtitle">
+              Stop losing clients to slow response times. TripAI instantly
+              generates personalized trip quotes using your actual supplier
+              contracts and pricing—saving your operators 15 hours per day and
+              increasing your lead conversion by 23%.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card feature-card-large">
+              <div class="feature-card-content">
+                <div class="feature-icon-wrap">
+                  <svg viewBox="0 0 48 48" fill="none">
+                    <rect width="48" height="48" rx="14" fill="#EBF3FF" />
+                    <path
+                      d="M16 18h16v2H16zm16 6H16v2h16zm-10 6h10v2H22z"
+                      fill="#1a6aff"
+                    />
+                    <circle cx="14" cy="19" r="2" fill="#1a6aff" />
+                    <circle cx="14" cy="25" r="2" fill="#1a6aff" />
+                    <circle cx="14" cy="31" r="2" fill="#00d4aa" />
+                  </svg>
+                </div>
+                <h3>Answer every client, instantly</h3>
+                <p>
+                  Your clients message at 11 PM asking about Bali packages.
+                  TripAI responds in 30 seconds with a complete
+                  itinerary—flights, hotels, activities—pulled from your real
+                  inventory and partner rates. No more "I'll get back to you
+                  tomorrow" that loses the sale.
+                </p>
+              </div>
+              <div class="feature-card-visual">
+                <div class="feature-visual-demo">
+                  <div class="demo-notification">
+                    <div class="demo-notif-icon">💬</div>
+                    <div class="demo-notif-text">
+                      <strong>New inquiry — Sarah M.</strong>
+                      <span>Bali trip for 2, March 15-22</span>
+                    </div>
+                    <span class="demo-notif-time">11:47 PM</span>
+                  </div>
+                  <div class="demo-notification demo-notification-response">
+                    <div class="demo-notif-icon">✅</div>
+                    <div class="demo-notif-text">
+                      <strong>Quote sent — Sarah M.</strong>
+                      <span>$3,872 — Bali Paradise 7N</span>
+                    </div>
+                    <span class="demo-notif-time">11:47 PM</span>
+                  </div>
+                  <div class="demo-response-time">
+                    <span class="demo-time-label">Response time</span>
+                    <span class="demo-time-value">28s</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrap">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect width="48" height="48" rx="14" fill="#E6FFF7" />
+                  <path
+                    d="M24 14c-6 0-11 4-11 9s5 9 11 9c1 0 2-.1 3-.3l5 2-1.5-4C33 27.5 35 25 35 23c0-5-5-9-11-9z"
+                    fill="#00d4aa"
+                  />
+                  <path
+                    d="M20 21h8M20 25h5"
+                    stroke="white"
+                    stroke-width="1.5"
+                  />
+                </svg>
+              </div>
+              <h3>Real prices from your actual partnerships</h3>
+              <p>
+                Unlike generic travel tools that show fake prices, TripAI
+                connects directly to your supplier databases and negotiated
+                rates. It pulls live availability from your preferred hotel
+                chains, tour operators, and airline contracts.
+              </p>
+              <div class="feature-detail">
+                <strong>How it works:</strong> Our smart data technology reads
+                your supplier catalogs, partnership agreements, and pricing
+                sheets. When a client asks for a trip, TripAI cross-references
+                everything and builds a quote using your best
+                rates—automatically.
+              </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrap">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect width="48" height="48" rx="14" fill="#FFF4EB" />
+                  <path
+                    d="M24 15c-5 0-9 4-9 9s4 9 9 9 9-4 9-9-4-9-9-9zm0 14c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"
+                    fill="#ff8c42"
+                  />
+                  <path
+                    d="M24 20v4l3 2"
+                    stroke="#ff8c42"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="33" cy="17" r="4" fill="#1a6aff" />
+                  <text
+                    x="33"
+                    y="19.5"
+                    text-anchor="middle"
+                    fill="white"
+                    font-size="6"
+                    font-weight="bold"
+                  >
+                    ↑
+                  </text>
+                </svg>
+              </div>
+              <h3>Your operators become closers, not clerks</h3>
+              <p>
+                Right now, your best salespeople spend 6 hours per day copying
+                flight details into itineraries. TripAI does that work in 20
+                seconds. Your team shifts from data entry to building
+                relationships and upselling.
+              </p>
+              <div class="feature-highlight">
+                <div class="highlight-stat">80%</div>
+                <div class="highlight-text">
+                  of time now spent on client conversations instead of admin
+                  work
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-card feature-card-large feature-card-mint">
+              <div class="feature-card-content">
+                <h3>Never miss a lead again</h3>
+                <p>
+                  When clients reach out after hours or during your busy season,
+                  TripAI is already working. It captures inquiries, sends
+                  personalized quotes, and keeps prospects warm until your team
+                  can follow up. The result? 23% more qualified leads convert
+                  because you responded while competitors were still sleeping.
+                </p>
+              </div>
+              <div class="feature-card-visual">
+                <div class="feature-activity-feed">
+                  <div class="activity-item">
+                    <span class="activity-dot activity-dot-blue"></span>
+                    <span class="activity-text"
+                      >New inquiry — Maldives honeymoon</span
+                    >
+                    <span class="activity-time">2:14 AM</span>
+                  </div>
+                  <div class="activity-item">
+                    <span class="activity-dot activity-dot-green"></span>
+                    <span class="activity-text"
+                      >Quote sent — Paris family trip</span
+                    >
+                    <span class="activity-time">3:02 AM</span>
+                  </div>
+                  <div class="activity-item">
+                    <span class="activity-dot activity-dot-green"></span>
+                    <span class="activity-text"
+                      >Follow-up scheduled — Japan tour</span
+                    >
+                    <span class="activity-time">4:45 AM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== HOW IT WORKS / DEMO CTA SECTION ===== -->
+      <section class="section section-demo" id="how-it-works">
+        <div class="container">
+          <div class="demo-banner">
+            <div class="demo-banner-visual">
+              <div class="demo-screen">
+                <div class="demo-screen-header">
+                  <span>TripAI Dashboard</span>
+                  <div class="demo-screen-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="demo-screen-body">
+                  <div class="demo-metric">
+                    <span class="demo-metric-label">Quotes Today</span>
+                    <span class="demo-metric-value">147</span>
+                    <span class="demo-metric-change">+34%</span>
+                  </div>
+                  <div class="demo-metric">
+                    <span class="demo-metric-label">Avg. Response</span>
+                    <span class="demo-metric-value">28s</span>
+                    <span class="demo-metric-change">-82%</span>
+                  </div>
+                  <div class="demo-metric">
+                    <span class="demo-metric-label">Conversion</span>
+                    <span class="demo-metric-value">23%</span>
+                    <span class="demo-metric-change">+23%</span>
+                  </div>
+                  <div class="demo-bar-chart">
+                    <div class="demo-bar" style="height: 40%"></div>
+                    <div class="demo-bar" style="height: 55%"></div>
+                    <div class="demo-bar" style="height: 45%"></div>
+                    <div class="demo-bar" style="height: 70%"></div>
+                    <div class="demo-bar" style="height: 65%"></div>
+                    <div
+                      class="demo-bar demo-bar-active"
+                      style="height: 90%"
+                    ></div>
+                    <div class="demo-bar" style="height: 80%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="demo-banner-content">
+              <h2>Tech that's instant. Expertise that's yours.</h2>
+              <p>
+                See how TripAI handles the grunt work while your team handles
+                what humans do best—building trust and closing sales.
+              </p>
+              <a href="#demo" class="btn btn-accent btn-lg"
+                >See TripAI In Action</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== INTEGRATIONS SECTION ===== -->
+      <section class="section integrations-section" id="integrations">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Seamless Setup</span>
+            <h2>Plug into what you already use</h2>
+            <p class="section-subtitle">
+              TripAI connects to your existing supplier portals, booking
+              systems, and CRM—no massive overhaul required.
+            </p>
+          </div>
+
+          <div class="integrations-grid">
+            <div class="integration-card">
+              <div class="integration-icon">
+                <svg viewBox="0 0 56 56" fill="none">
+                  <rect width="56" height="56" rx="16" fill="#EBF3FF" />
+                  <path
+                    d="M18 24h20v2H18zm0 4h20v2H18zm0 4h14v2H18z"
+                    fill="#1a6aff"
+                  />
+                  <path
+                    d="M34 28l6 6M34 34l6-6"
+                    stroke="#00d4aa"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Auto-sync your inventory</h3>
+              <p>
+                TripAI pulls rates, availability, and package details from your
+                supplier dashboards automatically. When a hotel updates pricing
+                or a tour goes on sale, TripAI knows instantly.
+              </p>
+              <div class="integration-logos">
+                <span class="integration-tag">Sabre</span>
+                <span class="integration-tag">Amadeus</span>
+                <span class="integration-tag">Travelport</span>
+                <span class="integration-tag">Hotelbeds</span>
+                <span class="integration-tag">Viator</span>
+                <span class="integration-tag">+40 more</span>
+              </div>
+            </div>
+
+            <div class="integration-card">
+              <div class="integration-icon">
+                <svg viewBox="0 0 56 56" fill="none">
+                  <rect width="56" height="56" rx="16" fill="#E6FFF7" />
+                  <path
+                    d="M20 18h16v20H20z"
+                    stroke="#00d4aa"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M24 24h8M24 28h6M24 32h8"
+                    stroke="#00d4aa"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="22" cy="18" r="3" fill="#1a6aff" />
+                </svg>
+              </div>
+              <h3>Quotes in your brand voice</h3>
+              <p>
+                Every itinerary TripAI generates matches your agency's tone.
+                Professional, friendly, luxury-focused—however you normally
+                communicate. Clients see your branding, your recommendations,
+                your value-add.
+              </p>
+            </div>
+
+            <div class="integration-card">
+              <div class="integration-icon">
+                <svg viewBox="0 0 56 56" fill="none">
+                  <rect width="56" height="56" rx="16" fill="#FFF4EB" />
+                  <path
+                    d="M28 18l-10 6v8l10 6 10-6v-8l-10-6z"
+                    stroke="#ff8c42"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M28 24v6M24 27l4 3 4-3"
+                    stroke="#ff8c42"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="28" cy="20" r="2" fill="#1a6aff" />
+                </svg>
+              </div>
+              <h3>Approvals on autopilot</h3>
+              <p>
+                Set margin rules once. TripAI automatically checks that every
+                quote hits your profit targets before sending. Out-of-margin
+                requests get flagged for your team to review—keeping you
+                profitable.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== TESTIMONIAL SECTION ===== -->
+      <section class="section testimonial-section">
+        <div class="container">
+          <div class="testimonial-card">
+            <div class="testimonial-quote-mark">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M14 28c-3 0-6-2-6-6 0-6 5-10 10-12l2 3c-4 2-6 4-6 7 0 0 1-1 3-1 3 0 5 2 5 5s-3 4-5 4h-3zm18 0c-3 0-6-2-6-6 0-6 5-10 10-12l2 3c-4 2-6 4-6 7 0 0 1-1 3-1 3 0 5 2 5 5s-3 4-5 4h-3z"
+                  fill="#1a6aff"
+                  opacity="0.15"
+                />
+              </svg>
+            </div>
+            <blockquote>
+              "We were getting 40 quote requests per day and could only respond
+              to 20. We were literally turning away business. TripAI now handles
+              the first response for every inquiry—our team jumps in for
+              follow-ups. Last quarter we closed
+              <strong>23% more deals</strong> without adding headcount."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">MD</div>
+              <div class="testimonial-info">
+                <strong>Maria Delgado</strong>
+                <span>Owner @ Wanderlust Travel Advisors</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== BENEFITS / CTA SECTION ===== -->
+      <section class="section benefits-section">
+        <div class="container">
+          <div class="benefits-wrapper">
+            <div class="benefits-content">
+              <span class="section-tag section-tag-light"
+                >Time To Level Up</span
+              >
+              <h2>It's time your agency worked smarter, not harder</h2>
+              <p>
+                With TripAI handling repetitive quoting, your team can finally
+                focus on what grows your business—relationships and sales.
+              </p>
+              <ul class="benefits-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="12" fill="#00d4aa" />
+                    <path
+                      d="M7 12.5l3.5 3.5 6.5-7"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  Instant custom itineraries (flights, hotels, activities)
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="12" fill="#00d4aa" />
+                    <path
+                      d="M7 12.5l3.5 3.5 6.5-7"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  Real pricing from your supplier contracts
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="12" fill="#00d4aa" />
+                    <path
+                      d="M7 12.5l3.5 3.5 6.5-7"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  24/7 availability for client inquiries
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="12" fill="#00d4aa" />
+                    <path
+                      d="M7 12.5l3.5 3.5 6.5-7"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  Saves operators 15+ hours per week per person
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="12" fill="#00d4aa" />
+                    <path
+                      d="M7 12.5l3.5 3.5 6.5-7"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  23% increase in lead-to-booking conversion
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="12" fill="#00d4aa" />
+                    <path
+                      d="M7 12.5l3.5 3.5 6.5-7"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  Works with your existing supplier relationships
+                </li>
+              </ul>
+              <a href="#trial" class="btn btn-accent btn-lg"
+                >Start Free Trial</a
+              >
+            </div>
+            <div class="benefits-visual">
+              <div class="benefits-visual-inner">
+                <div class="benefit-card-float benefit-card-1">
+                  <span class="benefit-card-emoji">✈️</span>
+                  <span>Flight quotes</span>
+                  <span class="benefit-check">✓</span>
+                </div>
+                <div class="benefit-card-float benefit-card-2">
+                  <span class="benefit-card-emoji">🏨</span>
+                  <span>Hotel availability</span>
+                  <span class="benefit-check">✓</span>
+                </div>
+                <div class="benefit-card-float benefit-card-3">
+                  <span class="benefit-card-emoji">🎯</span>
+                  <span>Activities & tours</span>
+                  <span class="benefit-check">✓</span>
+                </div>
+                <div class="benefit-card-float benefit-card-4">
+                  <span class="benefit-card-emoji">💰</span>
+                  <span>Margin verification</span>
+                  <span class="benefit-check">✓</span>
+                </div>
+                <div class="benefit-card-float benefit-card-5">
+                  <span class="benefit-card-emoji">📧</span>
+                  <span>Branded delivery</span>
+                  <span class="benefit-check">✓</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PRICING SECTION ===== -->
+      <section class="section pricing-section" id="pricing">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Transparent Pricing</span>
+            <h2>Simple, Predictable Pricing</h2>
+            <p class="section-subtitle">
+              No enterprise sales calls. No hidden fees. Just transparent
+              pricing that makes sense for agencies of every size.
+            </p>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- Starter -->
+            <div class="pricing-card">
+              <div class="pricing-card-header">
+                <h3>Starter</h3>
+                <div class="pricing-amount">
+                  <span class="pricing-currency">$</span>
+                  <span class="pricing-number">2,500</span>
+                  <span class="pricing-period">/month</span>
+                </div>
+                <p class="pricing-desc">
+                  Perfect for boutique agencies ready to automate
+                </p>
+              </div>
+              <ul class="pricing-features">
+                <li>Up to 500 quote requests per month</li>
+                <li>Connects to 10 supplier portals</li>
+                <li>Basic customization (logo, brand colors)</li>
+                <li>Email & chat support</li>
+                <li>24/7 AI availability</li>
+              </ul>
+              <a href="#trial" class="btn btn-outline btn-block"
+                >Start Free Trial</a
+              >
+            </div>
+
+            <!-- Growth -->
+            <div class="pricing-card pricing-card-featured">
+              <div class="pricing-popular-badge">Most Popular</div>
+              <div class="pricing-card-header">
+                <h3>Growth</h3>
+                <div class="pricing-amount">
+                  <span class="pricing-currency">$</span>
+                  <span class="pricing-number">5,000</span>
+                  <span class="pricing-period">/month</span>
+                </div>
+                <p class="pricing-desc">
+                  For agencies scaling up without burning out
+                </p>
+              </div>
+              <ul class="pricing-features">
+                <li>Up to 2,000 quote requests per month</li>
+                <li>Unlimited supplier integrations</li>
+                <li>Full brand customization</li>
+                <li>CRM integration (Salesforce, HubSpot, Zoho)</li>
+                <li>Dedicated success manager</li>
+                <li>Priority support</li>
+              </ul>
+              <a href="#trial" class="btn btn-accent btn-block"
+                >Start Free Trial</a
+              >
+            </div>
+
+            <!-- Enterprise -->
+            <div class="pricing-card">
+              <div class="pricing-card-header">
+                <h3>Enterprise</h3>
+                <div class="pricing-amount">
+                  <span class="pricing-number pricing-custom">Custom</span>
+                  <span class="pricing-period">pricing</span>
+                </div>
+                <p class="pricing-desc">
+                  Built for networks and high-volume agencies
+                </p>
+              </div>
+              <ul class="pricing-features">
+                <li>Unlimited quote requests</li>
+                <li>White-label option (your branding only)</li>
+                <li>Multi-location support</li>
+                <li>API access for custom workflows</li>
+                <li>Advanced analytics dashboard</li>
+                <li>Onboarding & training included</li>
+              </ul>
+              <a href="#contact" class="btn btn-outline btn-block"
+                >Talk to Sales</a
+              >
+            </div>
+          </div>
+
+          <p class="pricing-note">
+            <strong>Try TripAI free for 30 days.</strong> No credit card
+            required. Generate real quotes for real clients. Cancel anytime.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== FAQ SECTION ===== -->
+      <section class="section faq-section" id="faq">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Got Questions?</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+
+          <div class="faq-grid">
+            <details class="faq-item">
+              <summary>
+                <span>Will this replace my travel agents?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  No. TripAI replaces the boring part of their job—copying
+                  flight times, calculating package pricing, looking up hotel
+                  availability. Your agents keep doing what AI can't: building
+                  relationships, understanding nuanced preferences, and
+                  delivering exceptional service. Think of TripAI as the junior
+                  assistant who does research while your pros close deals.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>What if the AI quotes the wrong price?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  TripAI only shows prices it pulls directly from your live
+                  supplier feeds. If a supplier portal says a hotel room is
+                  $180/night, that's what TripAI quotes—no guessing. We also
+                  include a <strong>$5M error insurance policy</strong>. If
+                  TripAI ever quotes an unbookable price, we cover the
+                  difference.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How long does setup take?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Most agencies are generating live quotes within 48 hours. Our
+                  team handles the technical integration with your supplier
+                  portals. You provide login credentials and tell us your margin
+                  rules. We configure everything and train your team. Then
+                  you're live.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Does it work with niche suppliers?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Yes. If your supplier has a portal, API, or even just
+                  downloadable rate sheets, we can connect to it. We've
+                  integrated with everything from major GDS systems to small
+                  regional tour operators. If it's not already in our system,
+                  we'll build the connection for you.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can it handle complex, custom trips?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  TripAI handles 80% of standard inquiries automatically—beach
+                  vacations, city breaks, cruise packages. For complex requests
+                  (multi-country tours, destination weddings, group travel with
+                  special needs), TripAI does the groundwork research and
+                  creates a draft quote for your agents to finalize. This still
+                  saves hours of manual work.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>What happens to clients who book through it?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  TripAI generates the quote. Your agent reviews it, adds
+                  personal touches, and sends it to the client. When the client
+                  is ready to book, your agent processes the reservation through
+                  your normal systems. TripAI doesn't handle payments—it's
+                  purely a quote automation tool that feeds into your existing
+                  workflow.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FINAL CTA SECTION ===== -->
+      <section class="section cta-section" id="trial">
+        <div class="container">
+          <div class="cta-content">
+            <h2>Ready to stop losing clients to slow response times?</h2>
+            <p>
+              Join other travel agencies using TripAI to respond faster, quote
+              smarter, and close more deals.
+            </p>
+            <a href="#trial" class="btn btn-white btn-lg"
+              >Start Your Free 30-Day Trial</a
+            >
+            <span class="cta-note"
+              >No credit card required. Full access. Real quotes. Cancel
+              anytime.</span
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a href="/" class="logo footer-logo" aria-label="TripAI Home">
+              <svg
+                class="logo-icon"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="40" height="40" rx="10" fill="#1a6aff" />
+                <path d="M12 14h16v3H22v12h-4V17h-6v-3z" fill="white" />
+                <circle cx="30" cy="14" r="3" fill="#00d4aa" />
+              </svg>
+              <span class="logo-text"
+                >Trip<span class="logo-accent">AI</span></span
+              >
+            </a>
+            <p class="footer-tagline">Let's grow your agency together.</p>
+            <div class="footer-contact">
+              <a href="mailto:hello@tripai.com">hello@tripai.com</a>
+              <a href="tel:18008747241">1-800-TRIP-AI1</a>
+            </div>
+            <div class="footer-social">
+              <a
+                href="https://linkedin.com/company/tripai"
+                aria-label="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+              </a>
+              <a href="https://twitter.com/tripai" aria-label="Twitter / X">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
+              <a href="https://instagram.com/tripai" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-nav">
+            <div class="footer-col">
+              <h4>Platform</h4>
+              <ul>
+                <li><a href="/">Homepage</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#demo">Request Demo</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/customers">Customers</a></li>
+                <li><a href="/blog">Blog</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Support</h4>
+              <ul>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="/privacy">Privacy Policy</a></li>
+                <li><a href="/terms">Terms of Service</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 TripAI Inc. All rights reserved.</p>
+          <nav class="footer-legal">
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms of Service</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const menuToggle = document.querySelector(".mobile-menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", !isOpen);
+        menuToggle.classList.toggle("active");
+        mobileMenu.classList.toggle("open");
+        document.body.classList.toggle("menu-open");
+      });
+
+      // Close mobile menu on link click
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.classList.remove("active");
+          mobileMenu.classList.remove("open");
+          document.body.classList.remove("menu-open");
+        });
+      });
+
+      // Sticky header
+      const header = document.querySelector(".site-header");
+      let lastScroll = 0;
+
+      window.addEventListener("scroll", () => {
+        const currentScroll = window.pageYOffset;
+        if (currentScroll > 100) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+        lastScroll = currentScroll;
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            const headerOffset = 80;
+            const elementPosition = target.getBoundingClientRect().top;
+            const offsetPosition =
+              elementPosition + window.pageYOffset - headerOffset;
+            window.scrollTo({ top: offsetPosition, behavior: "smooth" });
+          }
+        });
+      });
+
+      // Animate on scroll (simple IntersectionObserver)
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate-in");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document
+        .querySelectorAll(
+          ".feature-card, .integration-card, .pricing-card, .faq-item, .testimonial-card, .benefits-wrapper, .demo-banner",
+        )
+        .forEach((el) => {
+          el.classList.add("animate-target");
+          observer.observe(el);
+        });
+    </script>
+  </body>
+</html>
